@@ -1,0 +1,14 @@
+{
+  "name": "cypress-saucedemo-automation",
+  "version": "1.0.0",
+  "description": "Cypress E2E automation for SauceDemo using Page Object Model and custom commands",
+  "private": true,
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^16.6.0"
+  }
+}
